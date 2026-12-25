@@ -1254,9 +1254,9 @@ dependencies = [
 
 [[package]]
 name = "swc_compiler_base"
-version = "68.0.1"
+version = "68.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6482ee2ea8b218d2f870caf5a6d496b3fcd3f61a2950a840b3a00c36a1804913"
+checksum = "147a604161f9e63bedde0e0de842aac0a1bd123352b561adbaf0be6af8e3f1f0"
 dependencies = [
  "anyhow",
  "base64",
